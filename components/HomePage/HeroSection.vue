@@ -38,35 +38,14 @@
           data-aos-delay="600"
           data-aos-duration="2000"
         >
-          <span>Designer graphique</span>
-          <span>basée au Épinal,</span>
-          <span>dans les Vosges.</span>
-        </p>
-        <p
-          class="flex flex-col mb-1.5"
-          data-aos="fade-right"
-          data-aos-delay="1600"
-          data-aos-duration="2000"
-        >
-          <span>Je conçois des réponses</span>
-          <span>créatives adaptées</span>
-          <span>à vos besoins.</span>
-          
-        </p>
-        <p
-          class="flex flex-col mb-1.5"
-          data-aos="fade-right"
-          data-aos-delay="2600"
-          data-aos-duration="2000"
-        >
-          <span>Chaque projet est construit</span>
-          <span>avec vous et travaillé</span>
-          <span>avec soin pour mettre.</span>
-          <span>en valeur votre identité</span>
+          <span>Je développe des univers visuels variés,</span>
+          <span>de la communication imprimée aux supports</span>
+          <span>digitaux, en passant par l'illustration</span>
+          <span>et l'édition.</span>
         </p>
       </div>
       <div
-        class="text-2xl md:text-6xl lg:text-8xl xl:text-9xl lg:-mt-8 uppercase order-1"
+        class="text-2xl md:text-6xl lg:text-8xl xl:text-9xl lg:-mt-8 uppercase order-1 leading-[1.6]"
         data-aos="fade-left"
         data-aos-delay="1050"
         data-aos-duration="2000"

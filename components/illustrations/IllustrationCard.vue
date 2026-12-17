@@ -6,6 +6,7 @@ defineProps({
   num: Number,
   titre: String,
   prix: String,
+  description: String,
   lien: Object,
   id: String,
 });
@@ -65,7 +66,7 @@ onBeforeUnmount(() => {
       </div>
     </div>
     <div class="max-w-lg py-3">
-
+      <p v-if="description" class="mt-2 normal-case">{{ description }}</p>
       <p v-if="prix">{{ prix }} €</p>
       <a v-if="lien.url" :href="lien.url">Acheter</a>
     </div>
